@@ -49,32 +49,6 @@ Typical columns in this dataset include:
    - Pie chart: **Movies vs TV Shows**
    - Bar chart: **Top 10 countries by number of Netflix titles**
 
-## How to run
-
-### Option A: Jupyter Notebook (local)
-
-1. Clone the repository.
-2. Create and activate a virtual environment.
-3. Install dependencies:
-
-   ```bash
-   pip install pandas numpy plotly
-   ```
-
-4. Start Jupyter and open the notebook:
-
-   ```bash
-   jupyter notebook
-   ```
-
-5. Run all cells in `netflix_dashboard.ipynb`.
-
-### Option B: VS Code
-
-1. Install the **Python** and **Jupyter** extensions.
-2. Open `netflix_dashboard.ipynb`.
-3. Select a Python kernel with the dependencies installed.
-4. Run the notebook cells.
 
 ## Output
 
@@ -82,16 +56,11 @@ The notebook renders interactive Plotly charts inline. When run locally, charts 
 
 ## Notes / improvements
 
-Potential enhancements if you want to expand this project:
+Potential future enhancements this project:
 
-- Add a `requirements.txt` or `environment.yml`
 - Add notebook sections for:
   - trends over time (titles added per year)
   - ratings distribution
   - genres/categories breakdown
-- Export charts to HTML and publish via GitHub Pages
-- Convert to a full dashboard app (e.g., Streamlit or Dash)
-
-## License
-
-No license file is currently included. If you plan to share or reuse the code broadly, consider adding an open-source license (MIT, Apache-2.0, etc.).
+- Export charts to HTML 
+- Convert to a full dashboard app 
